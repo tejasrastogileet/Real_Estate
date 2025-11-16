@@ -6,29 +6,39 @@ const About = () => {
       <section id="aboutUs_Mini">
         <div className="first_container">
           <div className="content">
-          <h1>ABOUT US</h1>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Temporibus
-            error sit dignissimos illum optio, numquam molestias quod! Sed?
-          </p>
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Commodi
-            voluptate vel quaerat sit repellat odio accusantium amet culpa a
-            dignissimos ab, excepturi ipsum delectus officiis, rem optio ex
-            recusandae eum.
-          </p>
-          <p>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate
-            nihil voluptatibus accusamus minus voluptatum dolores dignissimos
-            velit nisi neque facere.
-          </p>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio quam
-            voluptatibus necessitatibus? Ratione, omnis quo.
-          </p>
+            <h1>ABOUT URBANLEASE</h1>
+
+            <p>
+              UrbanLease is a modern rental housing platform designed to make
+              finding your next home simple, transparent, and stress-free. We
+              connect renters with reliable, verified properties across prime
+              urban locations.
+            </p>
+
+            <p>
+              Our mission is to redefine the renting experience by offering
+              curated listings, honest information, and an effortless search
+              journey. Whether you're looking for a studio apartment, a family
+              home, or a luxury rental, UrbanLease brings you a seamless
+              browsing experience.
+            </p>
+
+            <p>
+              We combine user-friendly technology with trusted property
+              partnerships, ensuring every listing meets quality standards.
+              From detailed property insights to guided support—UrbanLease is
+              built to help you make confident rental decisions.
+            </p>
+
+            <p>
+              Your comfort matters to us. With UrbanLease, discover spaces that
+              match your lifestyle, budget, and expectations—all in one place.
+            </p>
           </div>
-          <button>We strive to offer you best possible homes to stay!</button>
+
+          <button>We help you find the perfect place to call home.</button>
         </div>
+
         <div className="second_container">
           <div className="image_1">
             <img src="/people.jpg" alt="people" />

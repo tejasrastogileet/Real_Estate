@@ -5,24 +5,30 @@ import { RxHamburgerMenu } from "react-icons/rx";
 const Navbar = () => {
   const [navHeight, setNavHeight] = useState(false);
   const navigate = useNavigate();
-  const gotoHome = ()=>{
-    navigate('/');
-  }
+
+  const gotoHome = () => {
+    navigate("/");
+  };
+
   return (
     <>
       <nav className={navHeight ? "show nav" : "nav"}>
-        <div className="logo" onClick={()=> gotoHome()}>LUXURY RENTALS</div>
+        <div className="logo" onClick={gotoHome}>
+          URBANLEASE
+        </div>
+
         <ul>
           <li>
-            <Link to={"/aboutus"}>ABOUT US</Link>
+            <Link to={"/aboutus"}>ABOUT</Link>
           </li>
           <li>
-            <Link to={"/villas"}>VILLAS</Link>
+            <Link to={"/villas"}>PROPERTIES</Link>
           </li>
           <li>
             <Link to={"/contact"}>CONTACT</Link>
           </li>
         </ul>
+
         <RxHamburgerMenu
           className="hamburger"
           onClick={() => setNavHeight(!navHeight)}

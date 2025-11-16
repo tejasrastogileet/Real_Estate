@@ -8,51 +8,53 @@ const OurSpecialities = () => {
   const specialities = [
     {
       id: 1,
-      title: "Seafront",
+      title: "Waterfront Homes",
       icon: <SiWeightsandbiases />,
-      subText: "Have a look"
+      subText: "Explore options"
     },
     {
       id: 2,
-      title: "Pet Friendly",
+      title: "Pet-Friendly Spaces",
       icon: <MdOutlinePets />,
-      subText: "Pets allowed"
+      subText: "Pets welcome"
     },
     {
       id: 3,
-      title: "Electric Car",
+      title: "EV Charging Ready",
       icon: <MdElectricCar />,
-      subText: "Change your car"
+      subText: "Charge with ease"
     },
     {
       id: 4,
-      title: "Fitness/Gym",
+      title: "Fitness & Wellness",
       icon: <MdFitnessCenter />,
-      subText: "Work out"
+      subText: "Stay active"
     },
     {
       id: 5,
-      title: "Boat Morning",
+      title: "Nearby Marina",
       icon: <FaSailboat />,
-      subText: "Take a trip"
+      subText: "Plan a ride"
     },
   ];
+
   return (
     <>
       <section id="ourSpecialities">
-        <h1>OUR PROPERTIES SPECIALITIES</h1>
+        <h1>FEATURES THAT SET URBANLEASE APART</h1>
+
         <div className="specialities_container">
-          {
-            specialities.map(element=>{
-              return(
-                <div className="card" key={element.id}>
-                    <div className="icon">{element.icon}</div>
-                    <div className="title_text">{element.title}</div>
-                    <div className="subtitle_text">{element.subText} <FaLongArrowAltRight/></div>
+          {specialities.map((element) => {
+            return (
+              <div className="card" key={element.id}>
+                <div className="icon">{element.icon}</div>
+                <div className="title_text">{element.title}</div>
+                <div className="subtitle_text">
+                  {element.subText} <FaLongArrowAltRight />
                 </div>
-              )
-            })
-          }
+              </div>
+            );
+          })}
         </div>
       </section>
     </>

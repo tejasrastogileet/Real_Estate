@@ -857,68 +857,91 @@ h5 {
 }
 
 /***********************************FOOTER STYLING**************************************************/
+/***********************************FOOTER STYLING (UPDATED)**************************************************/
+
 .otherPage_footer {
-  background: #111;
-  padding: 50px 20px 50px 20px;
+  background: #3a3a3a; /* Grey background */
+  padding: 60px 20px;
   display: flex;
   justify-content: center;
+  gap: 70px;
+  color: #ffffff; /* White text */
 }
+
 .homePage_footer {
-  padding: 200px 20px 50px 20px;
+  padding: 200px 20px 60px 20px;
+  background: #3a3a3a; /* Grey */
+  color: #ffffff;
 }
+
 .otherPage_footer .container:first-child {
   width: 1100px;
   display: flex;
   flex-direction: column;
   gap: 15px;
-  color: #181d24;
+  color: #ffffff; /* White text */
   padding-right: 75px;
 }
-.otherPage_footer .container:first-child h4 {
-  text-align: start;
-}
-.otherPage_footer .container:first-child ul {
-  margin-top: 25px;
-  display: flex;
-  gap: 12px;
-}
-.otherPage_footer .container:first-child ul a {
-  text-decoration: none;
-  color: #181d24;
-}
+
 .otherPage_footer .container:last-child {
   width: 400px;
-  color: #181d24;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: #ffffff;
+}
+
+.otherPage_footer h4 {
+  color: #ffffff;
+  text-align: start;
+  font-weight: 700;
+}
+
+.otherPage_footer p {
+  color: #e8e8e8;
+  line-height: 1.5;
+}
+
+.otherPage_footer ul {
+  margin-top: 25px;
   display: flex;
   gap: 15px;
-  flex-direction: column;
 }
-.otherPage_footer .container:last-child h4 {
-  text-align: start;
+
+.otherPage_footer ul a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: 0.3s ease;
 }
+
+.otherPage_footer ul a:hover {
+  color: #d5d5d5;
+}
+
+/* Responsive Footer */
 @media (max-width: 986px) {
   .otherPage_footer .container:last-child h4 {
     text-align: center;
   }
 }
+
 @media (max-width: 850px) {
   .otherPage_footer {
     flex-direction: column;
-    gap: 25px;
-  }
-  .otherPage_footer .container:first-child h4 {
     text-align: center;
+    gap: 25px;
   }
   .otherPage_footer .container:first-child,
   .otherPage_footer .container:last-child {
-    padding: 0;
     width: 100%;
+    padding: 0;
     text-align: center;
   }
-  .otherPage_footer .container:first-child ul {
+  .otherPage_footer ul {
     margin: 0 auto;
   }
 }
+
 @media (max-width: 710px) {
   .otherPage_footer {
     padding: 30px 20px;
@@ -927,6 +950,7 @@ h5 {
     padding: 600px 20px 20px 20px;
   }
 }
+
 
 /**********************ALL VILLAS PAGE STYLING ***************************************/
 #allVillas {

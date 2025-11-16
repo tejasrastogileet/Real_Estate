@@ -4,8 +4,8 @@ const HeroSection = () => {
   return (
     <>
          <section id='hero'>
-            <h1>BE OUR GUEST</h1>
-            <p>LIVE LIKE A KING IN OUR BEST HOUSES</p>
+            <h1>BE OUR Family</h1>
+            <p>LIVE LIKE A BOSS IN OUR LUXURY HOUSES</p>
          </section>
     </>
   )

@@ -1,47 +1,76 @@
 import React from "react";
+import { villas } from "../villas";
+import { RxDot } from "react-icons/rx";
+import { IoIosPeople } from "react-icons/io";
+import { FaBed } from "react-icons/fa";
+import { BiArea } from "react-icons/bi";
+import { FaBath } from "react-icons/fa6";
 import { Link } from "react-router-dom";
-import { RiFacebookBoxLine, RiYoutubeLine, RiGithubLine } from "react-icons/ri";
-const SubContact = () => {
+
+const TopVillas = () => {
   return (
-    <>
-      <section id="contact_Mini">
-        <div className="super_container">
-        <div className="container_1">
-          <h3>Let's connect</h3>
-          <div>
-            <p>Phone</p>
-            <span>+001 1234 999</span>
-          </div>
-          <div>
-            <p>Email</p>
-            <span>zk@gmail.com</span>
-          </div>
-          <div>
-            <p>Address</p>
-            <span>House No.123 Sector A-1</span>
-          </div>
-          <ul>
-          <Link to={"/facebook"} target="_blank"><RiFacebookBoxLine/></Link>
-          <Link to={"/facebook"} target="_blank"><RiFacebookBoxLine/></Link>
-          <Link to={"/facebook"} target="_blank"><RiFacebookBoxLine/></Link>
-        </ul>
-        </div>
-        
-        <div className="container_2">
-          <h3>We'd love to hear from you</h3>
-          <form>
-            <div>
-              <input type="text" placeholder="Your Name"/>
-              <input type="email" placeholder="Email"/>
-            </div>
-            <textarea rows="4" placeholder="Your Message..."/>
-            <button type="submit">SEND</button>
-          </form>
-        </div>
-        </div>
-      </section>
-    </>
+    <section id="topVillas">
+      <h1>TOP RENTALS IN NEW YORK</h1>
+
+      <p>
+        Discover premium rental homes curated by UrbanLease.  
+        Hand-picked spaces across New York offering comfort, convenience, and
+        modern living. Explore our top selections verified personally by  
+        <strong> Tejas Rastogi </strong> to ensure you get the best homes in the city.
+      </p>
+
+      <div className="villasContainer">
+        {villas.slice(0, 3).map((element) => {
+          return (
+            <Link
+              to={`/villa/${element.id}`}
+              className="card"
+              key={element.id}
+            >
+              <img src={element.image} alt={element.name} />
+
+              <div className="location_text">
+                <span>{element.location}</span>
+                <span>
+                  <RxDot />
+                </span>
+                <span>{element.category}</span>
+              </div>
+
+              <div className="title_text">{element.name}</div>
+
+              <div className="specifications">
+                <div className="spec">
+                  <IoIosPeople />
+                  <span>{element.guests}</span>
+                  Guests
+                </div>
+                <div className="spec">
+                  <FaBed />
+                  <span>{element.bedrooms}</span>
+                  Bedrooms
+                </div>
+                <div className="spec">
+                  <BiArea />
+                  <span>{element.squareMeter}</span>
+                  Area
+                </div>
+                <div className="spec">
+                  <FaBath />
+                  <span>{element.bathrooms}</span>
+                  Bathrooms
+                </div>
+              </div>
+
+              <div className="badge">
+                From <span>€{element.dailyRent} / Day</span>
+              </div>
+            </Link>
+          );
+        })}
+      </div>
+    </section>
   );
 };
 
-export default SubContact;
+export default TopVillas;

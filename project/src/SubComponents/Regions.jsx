@@ -4,21 +4,30 @@ const Regions = () => {
   return (
     <>
       <section id='regions'>
-        <h1>OUR REGIONS</h1>
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem, accusantium quo! Expedita sint iusto quaerat excepturi velit similique.</p>
+        <h1>POPULAR RENTAL AREAS</h1>
+
+        <p>
+          Explore the most sought-after neighborhoods in and around New York. 
+          UrbanLease brings you verified rental properties in scenic and 
+          convenient locations—perfect for every lifestyle.
+        </p>
+
         <div className="region_container">
-        <div className="card">
-         <img src="/region1.jpg" alt="mountains" />
-         <h2>Mountains</h2>
-         <p><span>90</span> Properties</p> 
+
+          <div className="card">
+            <img src="/region1.jpg" alt="mountains" />
+            <h2>Uptown Hills</h2>
+            <p><span>90</span> Rentals Available</p> 
+          </div>
+
+          <div className="card">
+            <img src="/region2.jpg" alt="coastline" />
+            <h2>Riverside View</h2>
+            <p><span>52</span> Rentals Available</p> 
+          </div>
+
         </div>
-        <div className="card">
-        <img src="/region2.jpg" alt="coastline" />
-         <h2>Coastline</h2>
-         <p><span>52</span> Properties</p> 
-        </div>
-        </div>
-        </section> 
+      </section>
     </>
   )
 }
